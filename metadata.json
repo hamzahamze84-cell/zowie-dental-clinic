@@ -1,0 +1,6 @@
+{
+  "name": "Zowie Dental Clinic — Addis Ababa",
+  "description": "Modern, painless dental care and late-night emergency dental appointments in Addisu Gebeya / Gulele, Addis Ababa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
